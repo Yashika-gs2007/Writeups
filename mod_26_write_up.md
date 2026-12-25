@@ -3,7 +3,7 @@
 ## Challenge Overview
 The challenge asks us to decrypt a short ciphertext string encoded with **ROT13**—a simple Caesar shift cipher that rotates each letter in the English alphabet by 13 positions. The goal is to recover the original `picoCTF{...}` flag.
 
-## Evidence ,files or things given to for the challenge
+## Evidence ,files or things given for the challenge
 * **Target / URL / Host:** N/A (offline ciphertext challenge on picoGym)
 * **Files provided:** None — ciphertext given directly in the prompt:
   `cvpbPGS{arkg_gvzr_V'yy_gel_2_ebhaqf_bs_ebg13_hyLicInt}`
