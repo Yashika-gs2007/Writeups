@@ -1,4 +1,4 @@
-# Mod 26 (Cryptography, 10 pts) — picoCTF 2021
+# Mod 26 (Cryptography) — picoCTF 2021
 
 ## Challenge Overview
 The challenge asks us to decrypt a short ciphertext string encoded with **ROT13**—a simple Caesar shift cipher that rotates each letter in the English alphabet by 13 positions. The goal is to recover the original `picoCTF{...}` flag.
