@@ -27,13 +27,7 @@ Running the Python one-liner above decodes every alphabetic character by shiftin
 python3 -c 'import codecs; print(codecs.decode("cvpbPGS{arkg_gvzr_V'\''yy_gel_2_ebhaqf_bs_ebg13_hyLicInt}", "rot_13"))'
 ```
 
-Output:
-```text
-picoCTF{next_time_I'll_try_2_rounds_of_rot13_ulYvpVag}
-```
 
-## Flag
-`picoCTF{next_time_I'll_try_2_rounds_of_rot13_ulYvpVag}`
 
 ## Key Takeaways
 - **What worked / pattern spotted:** **ROT13 (Substitution / Caesar Shift Cipher)** — every letter shifts by a fixed offset of 13 modulo 26, making encryption and decryption the exact same operation. Known-plaintext prefixes like `picoCTF{` immediately expose simple shift ciphers.
